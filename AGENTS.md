@@ -15,3 +15,8 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## プロジェクトルール
+
+- 返答は必ず日本語で行うこと。
+- ファイルの変更や各種作業を行った際は、内容を詳しく理解できるように丁寧に説明すること。
